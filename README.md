@@ -196,6 +196,5 @@ Premium 3D web experience demonstration. All rights reserved.
 
 **PRISM ONE** — See Beyond Reality
 
-*Three.js r160 | WebGL 2.0 | Custom GLSL | Pure Performance*
 
 </div>
