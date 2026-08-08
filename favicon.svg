@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060608"/>
+      <stop offset="1" stop-color="#0d0e12"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c7cad1"/>
+      <stop offset="1" stop-color="#8a8d94"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a6ff7"/>
+      <stop offset="1" stop-color="#5b8bff"/>
+    </linearGradient>
+  </defs>
+  <!-- rounded square background -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="#1c1d23" stroke-width="1.5"/>
+  <!-- glow -->
+  <ellipse cx="32" cy="32" rx="24" ry="8" fill="rgba(58,111,247,0.18)"/>
+  <!-- temple arms -->
+  <path d="M8 30 L18 28" stroke="url(#frame)" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M56 30 L46 28" stroke="url(#frame)" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- lens rims -->
+  <rect x="14" y="22" width="17" height="20" rx="8" fill="none" stroke="url(#frame)" stroke-width="3"/>
+  <rect x="33" y="22" width="17" height="20" rx="8" fill="none" stroke="url(#frame)" stroke-width="3"/>
+  <!-- bridge -->
+  <path d="M31 28 Q32 25 33 28" stroke="url(#frame)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- lenses -->
+  <rect x="16.5" y="24.5" width="12" height="15" rx="6" fill="url(#lens)" opacity="0.55"/>
+  <rect x="35.5" y="24.5" width="12" height="15" rx="6" fill="url(#lens)" opacity="0.55"/>
+  <!-- lens shine -->
+  <path d="M17 31 Q20 27 23 29" stroke="rgba(255,255,255,0.6)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <path d="M36 31 Q39 27 42 29" stroke="rgba(255,255,255,0.6)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+</svg>
+

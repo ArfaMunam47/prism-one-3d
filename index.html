@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PRISM ONE — See Beyond Reality</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="apple-touch-icon" href="favicon.svg" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">PRISM<span>ONE</span></div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+    <div class="loader-pct">0%</div>
+  </div>
+</div>
+ 
+<div id="cursor"><div class="cursor-dot"></div><div class="cursor-ring"></div></div>
+ 
+<canvas id="webgl"></canvas>
+ 
+<header class="site-header">
+  <div class="logo">PRISM<span>ONE</span></div>
+  <nav class="main-nav">
+    <a href="#features" class="nav-link">Features</a>
+    <a href="#configure" class="nav-link">Configure</a>
+    <a href="#specs" class="nav-link">Specs</a>
+    <a href="#faq" class="nav-link">FAQ</a>
+  </nav>
+  <button class="menu-toggle" aria-label="menu"><span></span></button>
+</header>
+ 
+<main id="scroll-content">
+ 
+  <!-- HERO -->
+  <section class="section hero" id="hero">
+    <div class="hero-tag reveal">AI-POWERED AR GLASSES</div>
+    <h1 class="hero-title">
+      <span class="line reveal">See Beyond</span>
+      <span class="line reveal">Reality.</span>
+    </h1>
+    <p class="hero-sub reveal">The world's smartest AI-powered augmented reality glasses.</p>
+    <div class="hero-ctas reveal">
+      <button class="btn btn-primary magnetic">Pre-order Now</button>
+      <button class="btn btn-ghost magnetic"><span class="play-ico">&#9658;</span> Watch Experience</button>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"><div class="scroll-dot"></div></div>
+    </div>
+  </section>
+ 
+  <!-- SECTION 1: PRODUCT REVEAL -->
+  <section class="section" id="reveal">
+    <div class="section-label">01 — Product Reveal</div>
+    <h2 class="section-title">Every Detail, <br/>Engineered to Perfection.</h2>
+    <div class="floating-labels">
+      <div class="f-label" style="top:22%; left:8%;" data-tag="Ultra HD AR Display"><span class="dot"></span>Ultra HD AR Display</div>
+      <div class="f-label" style="top:36%; right:8%;" data-tag="AI Vision Processor"><span class="dot"></span>AI Vision Processor</div>
+      <div class="f-label" style="top:58%; left:10%;" data-tag="Spatial Audio"><span class="dot"></span>Spatial Audio</div>
+      <div class="f-label" style="top:70%; right:10%;" data-tag="Ultra Lightweight Frame"><span class="dot"></span>Ultra Lightweight Frame</div>
+    </div>
+  </section>
+ 
+  <!-- SECTION 2: EXPLODED VIEW -->
+  <section class="section" id="exploded">
+    <div class="section-label">02 — Exploded View</div>
+    <h2 class="section-title">Precision Inside <br/>Every Layer.</h2>
+    <div class="exploded-labels">
+      <div class="e-label" data-part="lens">Lens</div>
+      <div class="e-label" data-part="display">Display</div>
+      <div class="e-label" data-part="projector">Micro Projector</div>
+      <div class="e-label" data-part="chip">AI Chip</div>
+      <div class="e-label" data-part="camera">Camera</div>
+      <div class="e-label" data-part="mic">Microphones</div>
+      <div class="e-label" data-part="battery">Battery</div>
+      <div class="e-label" data-part="speaker">Speakers</div>
+      <div class="e-label" data-part="frame">Frame</div>
+    </div>
+  </section>
+ 
+  <!-- SECTION 3: AI ASSISTANT -->
+  <section class="section" id="ai">
+    <div class="section-label">03 — Intelligence</div>
+    <h2 class="section-title">Meet Your <br/>AI Assistant.</h2>
+    <div class="holo-panel">
+      <div class="holo-item">Real-time Translation</div>
+      <div class="holo-item">Object Recognition</div>
+      <div class="holo-item">Navigation</div>
+      <div class="holo-item">Meeting Notes</div>
+      <div class="holo-item">Voice Assistant</div>
+      <div class="holo-item">Instant Search</div>
+      <div class="holo-item">Live Information Overlay</div>
+    </div>
+  </section>
+ 
+  <!-- SECTION 4: REAL WORLD -->
+  <section class="section" id="world">
+    <div class="section-label">04 — Real World</div>
+    <h2 class="section-title">Wherever You Go, <br/>It Sees With You.</h2>
+    <div class="world-scenes">
+      <div class="world-scene active" data-scene="city">City Streets</div>
+      <div class="world-scene" data-scene="cycling">Cycling</div>
+      <div class="world-scene" data-scene="office">Office</div>
+      <div class="world-scene" data-scene="airport">Airport</div>
+      <div class="world-scene" data-scene="travel">Travel</div>
+      <div class="world-scene" data-scene="campus">Campus</div>
+    </div>
+    <div class="ar-overlays">
+      <div class="ar-chip">Navigation ↗</div>
+      <div class="ar-chip">Message from Mira</div>
+      <div class="ar-chip">Calendar · 3:00 PM</div>
+      <div class="ar-chip">22°C Clear</div>
+      <div class="ar-chip">240m ahead</div>
+      <div class="ar-chip">"Bonjour" → Hello</div>
+    </div>
+  </section>
+ 
+  <!-- SECTION 5: GESTURES -->
+  <section class="section" id="gestures">
+    <div class="section-label">05 — Gesture Control</div>
+    <h2 class="section-title">Control It <br/>Without Touching It.</h2>
+    <div class="gesture-list">
+      <div class="gesture-item active" data-g="pinch"><div class="g-ico">👌</div>Pinch</div>
+      <div class="gesture-item" data-g="swipe"><div class="g-ico">👋</div>Swipe</div>
+      <div class="gesture-item" data-g="tap"><div class="g-ico">👆</div>Tap</div>
+      <div class="gesture-item" data-g="scroll"><div class="g-ico">✋</div>Air Scroll</div>
+      <div class="gesture-item" data-g="rotate"><div class="g-ico">🤚</div>Rotate</div>
+    </div>
+  </section>
+ 
+  <!-- SECTION 6: LIFESTYLE -->
+  <section class="section" id="lifestyle">
+    <div class="section-label">06 — Lifestyle</div>
+    <h2 class="section-title">Made For <br/>Every Moment.</h2>
+<div class="lifestyle-grid">
+      <div class="life-card tilt-card">
+        <div class="life-img prof">
+          <div class="life-scene">
+            <div class="scene-ico">💼</div>
+            <div class="scene-fx fx-chart"><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="life-tag">Meetings · Focus · Multi-screen</div>
+        </div>
+        <span>Professional</span>
+      </div>
+      <div class="life-card tilt-card">
+        <div class="life-img fit">
+          <div class="life-scene">
+            <div class="scene-ico">🏃</div>
+            <div class="scene-fx fx-pulse"></div>
+          </div>
+          <div class="life-tag">Heart rate · Posture · Steps</div>
+        </div>
+        <span>Fitness</span>
+      </div>
+      <div class="life-card tilt-card">
+        <div class="life-img photo">
+          <div class="life-scene">
+            <div class="scene-ico">📸</div>
+            <div class="scene-fx fx-focus"><i></i></div>
+          </div>
+          <div class="life-tag">Hands-free capture · AI framing</div>
+        </div>
+        <span>Photography</span>
+      </div>
+      <div class="life-card tilt-card">
+        <div class="life-img game">
+          <div class="life-scene">
+            <div class="scene-ico">🎮</div>
+            <div class="scene-fx fx-game"><i></i><i></i></div>
+          </div>
+          <div class="life-tag">Immersive AR · Low latency</div>
+        </div>
+        <span>Gaming</span>
+      </div>
+      <div class="life-card tilt-card">
+        <div class="life-img travel">
+          <div class="life-scene">
+            <div class="scene-ico">🌍</div>
+            <div class="scene-fx fx-travel"><i></i><i></i><i></i></div>
+          </div>
+          <div class="life-tag">Translation · Navigation · Maps</div>
+        </div>
+        <span>Travel</span>
+      </div>
+      <div class="life-card tilt-card">
+        <div class="life-img edu">
+          <div class="life-scene">
+            <div class="scene-ico">🎓</div>
+            <div class="scene-fx fx-edu"><i></i></div>
+          </div>
+          <div class="life-tag">Learning · Notes · 3D models</div>
+        </div>
+        <span>Education</span>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- SECTION 7: FEATURES GRID -->
+  <section class="section section-static" id="features">
+    <div class="section-label">07 — Features</div>
+    <h2 class="section-title">Premium, <br/>Inside and Out.</h2>
+    <div class="features-grid">
+      <div class="feature-card tilt-card"><div class="fc-ico">✦</div><h3>AI Assistant</h3><p>Context-aware intelligence, always one glance away.</p></div>
+      <div class="feature-card tilt-card"><div class="fc-ico">⚡</div><h3>All-day Battery</h3><p>Up to 18 hours of immersive use on a single charge.</p></div>
+      <div class="feature-card tilt-card"><div class="fc-ico">◇</div><h3>Ultra Lightweight</h3><p>Just 38 grams of aerospace-grade titanium.</p></div>
+      <div class="feature-card tilt-card"><div class="fc-ico">◈</div><h3>Noise Cancellation</h3><p>Adaptive ANC tuned for natural conversation.</p></div>
+      <div class="feature-card tilt-card"><div class="fc-ico">♫</div><h3>Spatial Audio</h3><p>Directional sound that moves with your world.</p></div>
+      <div class="feature-card tilt-card"><div class="fc-ico">▣</div><h3>4K AR Display</h3><p>Micro-LED clarity invisible until you need it.</p></div>
+      <div class="feature-card tilt-card"><div class="fc-ico">✎</div><h3>Live Translation</h3><p>98 languages, translated in real time.</p></div>
+      <div class="feature-card tilt-card"><div class="fc-ico">♡</div><h3>Health Tracking</h3><p>Heart rate, posture and eye strain insights.</p></div>
+<div class="feature-card tilt-card"><div class="fc-ico">◎</div><h3>Eye Comfort</h3><p>Adaptive brightness protects your vision.</p></div>
+      <div class="feature-card tilt-card"><div class="fc-ico">●</div><h3>Privacy Indicator</h3><p>A visible light whenever the camera is active.</p></div>
+      <div class="feature-card tilt-card"><div class="fc-ico">➤</div><h3>Wireless Charging</h3><p>Drop it on the dock for a full charge in 40 minutes.</p></div>
+      <div class="feature-card tilt-card"><div class="fc-ico">⬡</div><h3>Military-grade Build</h3><p>Corrosion-resistant frame tested to aerospace standards.</p></div>
+    </div>
+  </section>
+ 
+  <!-- SECTION 8: CONFIGURATOR -->
+  <section class="section section-static" id="configure">
+    <div class="section-label">08 — Customize</div>
+    <h2 class="section-title">Build Your <br/>PRISM ONE.</h2>
+    <div class="configurator">
+      <div class="config-preview">
+        <div class="config-glasses" id="configGlasses"></div>
+      </div>
+      <div class="config-options">
+        <div class="config-group">
+          <label>Frame Color</label>
+          <div class="swatches" id="frameSwatches">
+            <button class="swatch active" data-color="#1a1a1e" style="background:#1a1a1e"></button>
+            <button class="swatch" data-color="#c7cad1" style="background:#c7cad1"></button>
+            <button class="swatch" data-color="#3a6ff7" style="background:#3a6ff7"></button>
+            <button class="swatch" data-color="#8a7355" style="background:#8a7355"></button>
+          </div>
+        </div>
+        <div class="config-group">
+          <label>Lens</label>
+          <div class="option-pills" id="lensOptions">
+            <button class="pill active" data-lens="clear">Clear</button>
+            <button class="pill" data-lens="tinted">Tinted</button>
+            <button class="pill" data-lens="mirror">Mirror</button>
+          </div>
+        </div>
+        <div class="config-group">
+          <label>Accessories</label>
+          <div class="option-pills" id="accOptions">
+            <button class="pill" data-acc="case">Charging Case</button>
+            <button class="pill" data-acc="cloth">Cleaning Cloth</button>
+            <button class="pill" data-acc="strap">Sport Strap</button>
+          </div>
+        </div>
+        <div class="config-group">
+          <label>Case</label>
+          <div class="option-pills" id="caseOptions">
+            <button class="pill active" data-case="matte">Matte Black</button>
+            <button class="pill" data-case="leather">Leather</button>
+          </div>
+        </div>
+        <div class="config-price">$1,299</div>
+        <button class="btn btn-primary magnetic full">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- SECTION 9: SPECS -->
+  <section class="section section-static" id="specs">
+    <div class="section-label">09 — Specifications</div>
+    <h2 class="section-title">Numbers That <br/>Speak for Themselves.</h2>
+    <div class="specs-list">
+      <div class="spec-row"><span>Display Resolution</span><div class="bar"><div class="bar-fill" data-w="96"></div></div><span class="spec-val">4K Micro-LED</span></div>
+      <div class="spec-row"><span>Battery Life</span><div class="bar"><div class="bar-fill" data-w="90"></div></div><span class="spec-val">18 Hours</span></div>
+      <div class="spec-row"><span>Weight</span><div class="bar"><div class="bar-fill" data-w="20"></div></div><span class="spec-val">38g</span></div>
+      <div class="spec-row"><span>AI Processing</span><div class="bar"><div class="bar-fill" data-w="98"></div></div><span class="spec-val">12 TOPS</span></div>
+      <div class="spec-row"><span>Field of View</span><div class="bar"><div class="bar-fill" data-w="85"></div></div><span class="spec-val">80°</span></div>
+      <div class="spec-row"><span>Water Resistance</span><div class="bar"><div class="bar-fill" data-w="70"></div></div><span class="spec-val">IPX4</span></div>
+    </div>
+  </section>
+ 
+  <!-- SECTION 10: TESTIMONIALS -->
+  <section class="section section-static" id="testimonials">
+    <div class="section-label">10 — Testimonials</div>
+    <h2 class="section-title">Loved By <br/>Early Adopters.</h2>
+    <div class="testimonial-grid">
+      <div class="testi-card tilt-card"><div class="stars">★★★★★</div><p>"It genuinely feels like using a device from the future — yet effortless."</p><div class="testi-user"><div class="avatar a1"></div><div><strong>Elena R.</strong><span>Product Designer</span></div></div></div>
+      <div class="testi-card tilt-card"><div class="stars">★★★★★</div><p>"The translation feature alone changed how I travel for work."</p><div class="testi-user"><div class="avatar a2"></div><div><strong>Marcus T.</strong><span>Consultant</span></div></div></div>
+      <div class="testi-card tilt-card"><div class="stars">★★★★★</div><p>"Lightweight, elegant, and the AI overlay never feels intrusive."</p><div class="testi-user"><div class="avatar a3"></div><div><strong>Sofia N.</strong><span>Architect</span></div></div></div>
+    </div>
+  </section>
+ 
+  <!-- SECTION 11: FAQ -->
+  <section class="section section-static" id="faq">
+    <div class="section-label">11 — FAQ</div>
+    <h2 class="section-title">Questions, <br/>Answered.</h2>
+    <div class="accordion">
+      <div class="acc-item active">
+        <button class="acc-head">How long does the battery last?<span class="acc-plus">+</span></button>
+        <div class="acc-body"><p>PRISM ONE lasts up to 18 hours of mixed use, with fast charging via the included case.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head">Can I use my own prescription lenses?<span class="acc-plus">+</span></button>
+        <div class="acc-body"><p>Yes, PRISM ONE supports custom prescription lens inserts fitted by any partner optician.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head">Is my data private?<span class="acc-plus">+</span></button>
+        <div class="acc-body"><p>All camera and voice data is processed on-device by default, with a visible LED whenever recording.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head">What phones are compatible?<span class="acc-plus">+</span></button>
+        <div class="acc-body"><p>PRISM ONE pairs with any modern iOS or Android device via the PRISM companion app.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head">When will it ship?<span class="acc-plus">+</span></button>
+        <div class="acc-body"><p>Pre-orders placed today are estimated to ship within 6-8 weeks.</p></div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- FINAL CTA -->
+  <section class="section" id="final-cta">
+    <h2 class="final-title">The Future <br/>Begins Today.</h2>
+    <div class="final-ctas">
+      <button class="btn btn-primary magnetic">Pre-order</button>
+      <button class="btn btn-ghost magnetic">Book Demo</button>
+      <button class="btn btn-ghost magnetic">Learn More</button>
+    </div>
+  </section>
+ 
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">PRISM<span>ONE</span></div>
+        <p>See beyond reality.</p>
+      </div>
+      <div class="footer-newsletter">
+        <label>Stay updated</label>
+        <div class="newsletter-input">
+          <input type="email" placeholder="Enter your email" />
+          <button class="btn btn-primary">Subscribe</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col"><h4>Navigation</h4><a href="#features">Features</a><a href="#configure">Configure</a><a href="#specs">Specs</a><a href="#faq">FAQ</a></div>
+      <div class="footer-col"><h4>Support</h4><a href="#">Contact</a><a href="#">Shipping</a><a href="#">Warranty</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="#">Privacy</a><a href="#">Terms</a></div>
+      <div class="footer-col social"><h4>Follow</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="instagram">IG</a>
+          <a href="#" aria-label="x">X</a>
+          <a href="#" aria-label="youtube">YT</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2024 PRISM ONE. All rights reserved.</div>
+  </footer>
+ 
+</main>
+ 
+<!-- ===== CART BADGE ===== -->
+<div id="cartBadge" title="View cart"><span id="cartCount">0</span></div>
+
+<!-- ===== TOAST CONTAINER ===== -->
+<div id="toastContainer"></div>
+
+<!-- ===== PREORDER MODAL ===== -->
+<div class="modal-overlay" id="preorderModal">
+  <div class="modal">
+    <button class="modal-close" data-close>×</button>
+    <div class="modal-icon">🕶️</div>
+    <h3>Pre-order PRISM ONE</h3>
+    <p>Reserve yours today with a $99 deposit. Estimated shipping 6–8 weeks.</p>
+    <div class="modal-field">
+      <input type="email" id="preorderEmail" placeholder="Your email address" />
+    </div>
+    <button class="btn btn-primary full" id="confirmPreorder">Confirm Pre-order</button>
+    <p class="modal-note">No payment required now. Cancel anytime.</p>
+  </div>
+</div>
+
+<!-- ===== VIDEO MODAL ===== -->
+<div class="modal-overlay" id="videoModal">
+  <div class="modal modal-video">
+    <button class="modal-close" data-close>×</button>
+    <div class="video-stage">
+      <div class="video-glow"></div>
+      <div class="video-anim">
+        <div class="holo-ring3"></div>
+        <div class="video-glasses">🕶️</div>
+        <div class="video-title">PRISM ONE — See Beyond Reality</div>
+        <div class="video-sub">Experience the future of AI-powered eyewear</div>
+        <div class="video-progress"><i></i></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
